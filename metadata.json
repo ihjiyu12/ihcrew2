@@ -1,0 +1,6 @@
+{
+  "name": "InhaCrew (인하크루)",
+  "description": "인하대학교 공모전 및 프로젝트 팀원 매칭 플랫폼",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
